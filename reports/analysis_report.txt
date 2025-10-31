@@ -1,0 +1,44 @@
+╔══════════════════════════════════════════════════════════╗
+║                  LOG ANALYSIS REPORT                      ║
+╚══════════════════════════════════════════════════════════╝
+
+SUMMARY STATISTICS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Total Logs                : 530
+Error Percentage          : 41.132075471698116
+Unique Error Messages     : 9
+Critical Logs Count       : 0
+Most Active Source        : NotificationService
+Peak Error Hour           : 10
+Average Logs Per Hour     : 176.66666666666666
+
+ERRORS PER HOUR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+10:00  | █████████████████████████████████████████████████████████████████████████████████████████████████ 97
+11:00  | ██████████████████████████████████████████████████████████████████████████████████████ 86
+12:00  | ███████████████████████████████████                35
+
+TOP 10 ERROR MESSAGES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ 1. Memory usage at 85%                                          (35 occurrences)
+ 2. Response time exceeding threshold (2.5s)                     (32 occurrences)
+ 3. Cache hit ratio below 70%                                    (30 occurrences)
+ 4. Database connection pool running low                         (28 occurrences)
+ 5. File upload failed: Size exceeds limit                       (23 occurrences)
+ 6. Connection timeout after 30s                                 (20 occurrences)
+ 7. Payment gateway unreachable                                  (19 occurrences)
+ 8. Database connection failed                                   (18 occurrences)
+ 9. Invalid JWT token detected                                   (13 occurrences)
+
+LOGS BY SOURCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+UserService               : 67
+InventoryService          : 66
+AuthService               : 59
+NotificationService       : 78
+DatabaseService           : 61
+EmailService              : 60
+OrderService              : 74
+PaymentService            : 65
+
+Report generated on: 2025-10-31 17:54:05

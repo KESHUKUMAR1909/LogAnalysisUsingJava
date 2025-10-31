@@ -1,0 +1,180 @@
+2025-10-31 10:00:00 ERROR AuthService - Connection timeout after 30s
+2025-10-31 10:00:43 INFO OrderService - Database connection established
+2025-10-31 10:02:08 ERROR NotificationService - Connection timeout after 30s
+2025-10-31 10:03:14 WARNING InventoryService - Response time exceeding threshold (2.5s)
+2025-10-31 10:04:24 WARNING UserService - Database connection pool running low
+2025-10-31 10:04:54 INFO PaymentService - Payment completed
+2025-10-31 10:05:59 INFO DatabaseService - Payment completed
+2025-10-31 10:06:36 INFO InventoryService - User logged in successfully
+2025-10-31 10:07:34 INFO PaymentService - Order processed successfully
+2025-10-31 10:08:13 INFO NotificationService - Database connection established
+2025-10-31 10:08:44 ERROR DatabaseService - Payment gateway unreachable
+2025-10-31 10:10:03 ERROR OrderService - Database connection failed
+2025-10-31 10:10:43 WARNING EmailService - Database connection pool running low
+2025-10-31 10:11:50 INFO NotificationService - Payment completed
+2025-10-31 10:12:12 INFO AuthService - Database connection established
+2025-10-31 10:12:29 WARNING InventoryService - Memory usage at 85%
+2025-10-31 10:13:22 INFO UserService - Email sent successfully
+2025-10-31 10:13:40 INFO UserService - Database connection established
+2025-10-31 10:14:07 INFO UserService - Order processed successfully
+2025-10-31 10:14:32 INFO UserService - User logged in successfully
+2025-10-31 10:15:28 ERROR PaymentService - File upload failed: Size exceeds limit
+2025-10-31 10:16:02 INFO DatabaseService - Email sent successfully
+2025-10-31 10:16:24 WARNING InventoryService - Response time exceeding threshold (2.5s)
+2025-10-31 10:16:45 INFO AuthService - Email sent successfully
+2025-10-31 10:17:42 INFO DatabaseService - Database connection established
+2025-10-31 10:18:00 ERROR UserService - Connection timeout after 30s
+2025-10-31 10:19:18 INFO OrderService - User logged in successfully
+2025-10-31 10:20:41 INFO PaymentService - Database connection established
+2025-10-31 10:21:09 WARNING DatabaseService - Cache hit ratio below 70%
+2025-10-31 10:21:24 ERROR NotificationService - Payment gateway unreachable
+2025-10-31 10:22:19 INFO AuthService - Payment completed
+2025-10-31 10:23:42 ERROR InventoryService - Database connection failed
+2025-10-31 10:24:56 ERROR InventoryService - Payment gateway unreachable
+2025-10-31 10:26:09 WARNING InventoryService - Database connection pool running low
+2025-10-31 10:26:35 INFO PaymentService - Payment completed
+2025-10-31 10:27:09 INFO PaymentService - Database connection established
+2025-10-31 10:27:33 WARNING InventoryService - Response time exceeding threshold (2.5s)
+2025-10-31 10:28:02 INFO PaymentService - Email sent successfully
+2025-10-31 10:28:14 INFO EmailService - Email sent successfully
+2025-10-31 10:29:02 INFO UserService - Application started successfully
+2025-10-31 10:30:18 INFO PaymentService - Payment completed
+2025-10-31 10:31:01 ERROR EmailService - Connection timeout after 30s
+2025-10-31 10:32:10 ERROR EmailService - Connection timeout after 30s
+2025-10-31 10:32:52 INFO AuthService - Database connection established
+2025-10-31 10:33:54 INFO OrderService - Payment completed
+2025-10-31 10:34:11 WARNING NotificationService - Response time exceeding threshold (2.5s)
+2025-10-31 10:34:37 INFO EmailService - User logged in successfully
+2025-10-31 10:34:52 WARNING NotificationService - Memory usage at 85%
+2025-10-31 10:35:12 WARNING UserService - Response time exceeding threshold (2.5s)
+2025-10-31 10:35:41 INFO AuthService - User logged in successfully
+2025-10-31 10:37:03 INFO PaymentService - Payment completed
+2025-10-31 10:38:05 INFO AuthService - Email sent successfully
+2025-10-31 10:38:40 ERROR NotificationService - Invalid JWT token detected
+2025-10-31 10:39:11 INFO NotificationService - Payment completed
+2025-10-31 10:40:18 INFO OrderService - User logged in successfully
+2025-10-31 10:41:11 WARNING UserService - Memory usage at 85%
+2025-10-31 10:42:35 INFO InventoryService - Payment completed
+2025-10-31 10:43:42 INFO EmailService - Database connection established
+2025-10-31 10:44:35 ERROR EmailService - Database connection failed
+2025-10-31 10:45:10 INFO PaymentService - Email sent successfully
+2025-10-31 10:45:22 ERROR InventoryService - File upload failed: Size exceeds limit
+2025-10-31 10:46:04 INFO PaymentService - Payment completed
+2025-10-31 10:47:05 INFO EmailService - Database connection established
+2025-10-31 10:47:27 INFO EmailService - Application started successfully
+2025-10-31 10:47:45 INFO DatabaseService - Application started successfully
+2025-10-31 10:48:50 WARNING UserService - Cache hit ratio below 70%
+2025-10-31 10:50:12 WARNING DatabaseService - Memory usage at 85%
+2025-10-31 10:50:41 WARNING DatabaseService - Database connection pool running low
+2025-10-31 10:51:57 INFO NotificationService - Application started successfully
+2025-10-31 10:52:52 WARNING PaymentService - Database connection pool running low
+2025-10-31 10:54:06 WARNING InventoryService - Cache hit ratio below 70%
+2025-10-31 10:54:27 INFO DatabaseService - User logged in successfully
+2025-10-31 10:55:48 INFO PaymentService - Payment completed
+2025-10-31 10:55:58 INFO InventoryService - Database connection established
+2025-10-31 10:56:59 INFO UserService - Application started successfully
+2025-10-31 10:58:02 INFO PaymentService - Application started successfully
+2025-10-31 10:58:57 INFO DatabaseService - Application started successfully
+2025-10-31 11:00:26 INFO UserService - Payment completed
+2025-10-31 11:00:42 WARNING EmailService - Memory usage at 85%
+2025-10-31 11:01:37 INFO OrderService - Application started successfully
+2025-10-31 11:01:58 INFO UserService - Email sent successfully
+2025-10-31 11:03:05 INFO InventoryService - Database connection established
+2025-10-31 11:04:03 INFO UserService - Email sent successfully
+2025-10-31 11:04:33 INFO OrderService - Order processed successfully
+2025-10-31 11:04:50 INFO DatabaseService - Order processed successfully
+2025-10-31 11:05:11 ERROR UserService - Database connection failed
+2025-10-31 11:05:29 INFO PaymentService - Application started successfully
+2025-10-31 11:05:45 ERROR DatabaseService - File upload failed: Size exceeds limit
+2025-10-31 11:06:51 INFO OrderService - Database connection established
+2025-10-31 11:07:38 INFO InventoryService - Application started successfully
+2025-10-31 11:08:08 INFO PaymentService - Order processed successfully
+2025-10-31 11:08:21 INFO UserService - Payment completed
+2025-10-31 11:08:35 INFO AuthService - User logged in successfully
+2025-10-31 11:08:50 INFO DatabaseService - User logged in successfully
+2025-10-31 11:10:14 INFO PaymentService - Database connection established
+2025-10-31 11:11:37 ERROR DatabaseService - Database connection failed
+2025-10-31 11:11:49 INFO NotificationService - Application started successfully
+2025-10-31 11:12:56 WARNING NotificationService - Database connection pool running low
+2025-10-31 11:13:56 ERROR OrderService - File upload failed: Size exceeds limit
+2025-10-31 11:14:13 INFO UserService - Payment completed
+2025-10-31 11:15:04 INFO InventoryService - Email sent successfully
+2025-10-31 11:15:15 INFO EmailService - Order processed successfully
+2025-10-31 11:15:26 ERROR InventoryService - Payment gateway unreachable
+2025-10-31 11:16:20 ERROR OrderService - Payment gateway unreachable
+2025-10-31 11:17:32 ERROR UserService - Payment gateway unreachable
+2025-10-31 11:18:23 INFO DatabaseService - Database connection established
+2025-10-31 11:19:51 INFO EmailService - Application started successfully
+2025-10-31 11:20:37 WARNING AuthService - Cache hit ratio below 70%
+2025-10-31 11:21:43 INFO OrderService - User logged in successfully
+2025-10-31 11:22:59 WARNING PaymentService - Response time exceeding threshold (2.5s)
+2025-10-31 11:23:24 ERROR UserService - Database connection failed
+2025-10-31 11:24:38 INFO UserService - Database connection established
+2025-10-31 11:26:06 INFO AuthService - Payment completed
+2025-10-31 11:27:13 INFO EmailService - Database connection established
+2025-10-31 11:28:39 WARNING PaymentService - Cache hit ratio below 70%
+2025-10-31 11:29:51 ERROR EmailService - Payment gateway unreachable
+2025-10-31 11:30:56 INFO OrderService - Application started successfully
+2025-10-31 11:31:18 INFO InventoryService - Email sent successfully
+2025-10-31 11:31:54 WARNING NotificationService - Response time exceeding threshold (2.5s)
+2025-10-31 11:33:20 INFO NotificationService - Database connection established
+2025-10-31 11:34:10 INFO EmailService - Application started successfully
+2025-10-31 11:34:32 INFO InventoryService - User logged in successfully
+2025-10-31 11:34:58 ERROR NotificationService - File upload failed: Size exceeds limit
+2025-10-31 11:35:32 INFO NotificationService - User logged in successfully
+2025-10-31 11:36:23 INFO OrderService - Payment completed
+2025-10-31 11:37:10 INFO PaymentService - Email sent successfully
+2025-10-31 11:38:13 INFO NotificationService - Email sent successfully
+2025-10-31 11:38:25 INFO AuthService - Order processed successfully
+2025-10-31 11:39:54 INFO AuthService - Email sent successfully
+2025-10-31 11:40:59 INFO EmailService - Database connection established
+2025-10-31 11:41:23 INFO AuthService - Email sent successfully
+2025-10-31 11:41:56 INFO PaymentService - Order processed successfully
+2025-10-31 11:43:12 INFO OrderService - Payment completed
+2025-10-31 11:44:41 WARNING InventoryService - Response time exceeding threshold (2.5s)
+2025-10-31 11:45:43 WARNING EmailService - Memory usage at 85%
+2025-10-31 11:46:31 WARNING NotificationService - Cache hit ratio below 70%
+2025-10-31 11:47:52 INFO AuthService - Payment completed
+2025-10-31 11:48:31 WARNING OrderService - Memory usage at 85%
+2025-10-31 11:49:08 INFO PaymentService - Email sent successfully
+2025-10-31 11:50:36 ERROR UserService - Payment gateway unreachable
+2025-10-31 11:51:40 WARNING AuthService - Memory usage at 85%
+2025-10-31 11:52:05 WARNING PaymentService - Memory usage at 85%
+2025-10-31 11:53:30 ERROR OrderService - File upload failed: Size exceeds limit
+2025-10-31 11:54:41 WARNING OrderService - Response time exceeding threshold (2.5s)
+2025-10-31 11:55:28 INFO InventoryService - Payment completed
+2025-10-31 11:56:29 WARNING DatabaseService - Memory usage at 85%
+2025-10-31 11:57:37 WARNING AuthService - Database connection pool running low
+2025-10-31 11:58:05 WARNING OrderService - Response time exceeding threshold (2.5s)
+2025-10-31 11:59:29 INFO NotificationService - User logged in successfully
+2025-10-31 12:00:35 INFO EmailService - Email sent successfully
+2025-10-31 12:01:31 INFO InventoryService - Payment completed
+2025-10-31 12:02:56 WARNING AuthService - Cache hit ratio below 70%
+2025-10-31 12:04:05 ERROR EmailService - Invalid JWT token detected
+2025-10-31 12:05:32 WARNING OrderService - Database connection pool running low
+2025-10-31 12:06:13 INFO UserService - User logged in successfully
+2025-10-31 12:07:34 INFO DatabaseService - Database connection established
+2025-10-31 12:07:44 WARNING NotificationService - Memory usage at 85%
+2025-10-31 12:09:13 INFO NotificationService - Application started successfully
+2025-10-31 12:10:29 INFO NotificationService - Application started successfully
+2025-10-31 12:10:43 INFO PaymentService - Order processed successfully
+2025-10-31 12:11:40 ERROR EmailService - Invalid JWT token detected
+2025-10-31 12:13:08 INFO AuthService - Order processed successfully
+2025-10-31 12:14:36 INFO AuthService - Email sent successfully
+2025-10-31 12:15:03 INFO OrderService - Payment completed
+2025-10-31 12:15:27 ERROR PaymentService - Payment gateway unreachable
+2025-10-31 12:16:33 WARNING OrderService - Response time exceeding threshold (2.5s)
+2025-10-31 12:17:24 INFO InventoryService - Order processed successfully
+2025-10-31 12:18:33 INFO OrderService - User logged in successfully
+2025-10-31 12:19:50 ERROR InventoryService - Connection timeout after 30s
+2025-10-31 12:21:15 WARNING UserService - Cache hit ratio below 70%
+2025-10-31 12:21:36 WARNING InventoryService - Memory usage at 85%
+2025-10-31 12:22:05 INFO PaymentService - Order processed successfully
+2025-10-31 12:22:38 INFO PaymentService - Email sent successfully
+2025-10-31 12:23:42 INFO PaymentService - Order processed successfully
+2025-10-31 12:24:33 INFO UserService - Database connection established
+2025-10-31 12:25:36 INFO UserService - Application started successfully
+2025-10-31 12:27:03 ERROR DatabaseService - File upload failed: Size exceeds limit
+2025-10-31 12:28:09 WARNING UserService - Memory usage at 85%
+2025-10-31 12:29:33 INFO DatabaseService - Database connection established
+2025-10-31 12:30:48 INFO PaymentService - Email sent successfully
